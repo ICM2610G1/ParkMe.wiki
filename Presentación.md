@@ -5,7 +5,6 @@
 **Nombre del Proyecto:** ParkMe
 
 
-Integrantes ="https://github.com/ICM2610G1/ParkMe/wiki/Presentaci%C3%B3n#integrantes"
 
 ## Integrantes
 
