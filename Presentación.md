@@ -5,7 +5,7 @@
 **Nombre del Proyecto:** ParkMe
 
 ## ¿Qué es ParkMe?
-> > > > ParkMe es una aplicación móvil que permite a los conductores encontrar parqueaderos disponibles cerca de su ubicación y a los operadores publicar y gestionar sus espacios de parqueo. La plataforma muestra información como ubicación, precio, disponibilidad y fotos, facilitando la búsqueda y selección de un parqueadero de forma rápida, confiable y en tiempo real.
+ParkMe es una aplicación móvil que permite a los conductores encontrar parqueaderos disponibles cerca de su ubicación y a los operadores publicar y gestionar sus espacios de parqueo. La plataforma muestra información como ubicación, precio, disponibilidad y fotos, facilitando la búsqueda y selección de un parqueadero de forma rápida, confiable y en tiempo real.
 
 ## Integrantes
 
@@ -18,6 +18,6 @@
 | ![Integrante 5](foto5.jpg) | Esteban Blanco Madrid | Soy estudiante de Ingeniería de Sistemas en la Pontificia Universidad Javeriana y monitor de Estructuras de Datos. Me interesa el desarrollo web y aplicaciones de software, tanto a nivel frontend como backend.
 
 
-##Historias de Uusario - ParkMe
+##Historias de Usuario - ParkMe
 
 Historias: [Historias de usuarios - ParkMe.pdf](https://github.com/user-attachments/files/25329874/Historias.de.usuarios.-.ParkMe.pdf)
