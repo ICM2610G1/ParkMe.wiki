@@ -2,8 +2,8 @@
 
 **Nombre del Grupo:** Axiom
 
+<img alt="image" src="https://github.com/user-attachments/assets/4aaf054c-e415-4548-ad55-d2ac209da8d8" width="200" height="200" >
 
-<img src="https://github.com/user-attachments/assets/3d4d0370-5058-44b0-83e5-d73c9227b597" width="400">
 **Nombre del Proyecto:** ParkMe
 
 
