@@ -13,3 +13,9 @@
 | ![Integrante 3](foto3.jpg) | Sophie Mejia Cuitiva | [Mini biografía de 1-3 líneas] |
 | ![Integrante 4](foto4.jpg) | Alejandro Lopez Beltran | [Mini biografía de 1-3 líneas] |
 | ![Integrante 5](foto5.jpg) | Esteban Blanco Madrid | [Mini biografía de 1-3 líneas] |
+
+
+
+
+
+##Entregables
