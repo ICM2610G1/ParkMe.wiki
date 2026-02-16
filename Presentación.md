@@ -1,4 +1,11 @@
 # ParkMe
+# Índice
+
+- [¿Qué es ParkMe?](#qué-es-parkme)
+- [Integrantes](#integrantes)
+- [Historias de Usuario - ParkMe](#historias-de-usuario---parkme)
+- [Diagrama de Clases - ParkMe](#diagrama-de-clases---parkme)
+- [MockUps Iniciales - ParkMe](#mockups-iniciales---parkme)
 
 **Nombre del Grupo:** Axiom
 
@@ -6,7 +13,7 @@
 
 **Nombre del Proyecto:** ParkMe
 
-<img width="300" height="300" alt="Untitled-3 (1)" src="https://github.com/user-attachments/assets/117aaaac-8a0c-443e-86a9-e6232d965b5d" />
+<img width="210" height="210" alt="Untitled-4 (1)" src="https://github.com/user-attachments/assets/960b268f-d33d-426a-b528-37d5ad4fba77" />
 
 
 
