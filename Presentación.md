@@ -18,6 +18,6 @@ ParkMe es una aplicación móvil que permite a los conductores encontrar parquea
 | ![Integrante 5](foto5.jpg) | Esteban Blanco Madrid | Soy estudiante de Ingeniería de Sistemas en la Pontificia Universidad Javeriana y monitor de Estructuras de Datos. Me interesa el desarrollo web y aplicaciones de software, tanto a nivel frontend como backend.
 
 
-##Historias de Usuario - ParkMe
+## Historias de Usuario - ParkMe
 
 Historias: [Historias de usuarios - ParkMe.pdf](https://github.com/user-attachments/files/25329874/Historias.de.usuarios.-.ParkMe.pdf)
