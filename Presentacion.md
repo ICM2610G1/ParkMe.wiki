@@ -1,70 +1,15 @@
-# Página de Presentación
+# Presentación
 
-## Nombre del Grupo
-Axiom
+**Nombre del Grupo:** Axiom
 
----
+**Nombre del Proyecto:** ParkMe
 
-## Nombre del Proyecto
-ParkMe
+## Integrantes
 
-
-## Integrantes del Equipo
-
-### Integrante 1
-**Nombre:**  
-[Escribir nombre]
-
-**Foto:**  
-![Foto integrante 1](pegar_link_imagen)
-
-**Mini biografía:**  
-[Escribir mini biografía]
-
----
-
-### Integrante 2
-**Nombre:**  
-[Escribir nombre]
-
-**Foto:**  
-![Foto integrante 2](pegar_link_imagen)
-
-**Mini biografía:**  
-[Escribir mini biografía]
-
----
-
-### Integrante 3
-**Nombre:**  
-[Escribir nombre]
-
-**Foto:**  
-![Foto integrante 3](pegar_link_imagen)
-
-**Mini biografía:**  
-[Escribir mini biografía]
-
----
-
-### Integrante 4
-**Nombre:**  
-[Escribir nombre]
-
-**Foto:**  
-![Foto integrante 4](pegar_link_imagen)
-
-**Mini biografía:**  
-[Escribir mini biografía]
-
----
-
-### Integrante 5
-**Nombre:**  
-[Escribir nombre]
-
-**Foto:**  
-![Foto integrante 5](pegar_link_imagen)
-
-**Mini biografía:**  
-[Escribir mini biografía]
+| Foto | Nombre | Mini biografía |
+|------|--------|----------------|
+| ![Integrante 1](foto1.jpg) | [Nombre Completo 1] | [Mini biografía de 1-3 líneas] |
+| ![Integrante 2](foto2.jpg) | [Nombre Completo 2] | [Mini biografía de 1-3 líneas] |
+| ![Integrante 3](foto3.jpg) | [Nombre Completo 3] | [Mini biografía de 1-3 líneas] |
+| ![Integrante 4](foto4.jpg) | [Nombre Completo 4] | [Mini biografía de 1-3 líneas] |
+| ![Integrante 5](foto5.jpg) | [Nombre Completo 5] | [Mini biografía de 1-3 líneas] |
