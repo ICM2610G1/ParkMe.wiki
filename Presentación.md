@@ -24,11 +24,11 @@ ParkMe es una aplicación móvil que permite a los conductores encontrar parquea
 
 | Foto | Nombre | Mini biografía |
 |------|--------|----------------|
-| ![Integrante 1](foto1.jpg) | David Santiago Calderón Idárraga | Soy estudiante de ingeneria de sistemas en la Universidad Javeriana. Me gusta el analisis y diseño de software. Estoy interesado en el diseño de bases de datos y estructuras de información. Soy monitor de redes y comunicaciones|
-| ![Integrante 2](foto2.jpg) | Santiago Ibañez Niño | Soy estudiante de Ingeniería de Sistemas de 18 años, enfocado en el desarrollo de software con interés en inteligencia artificial, desarrollo web y analítica de datos. Cuento con experiencia en monitoría de programación avanzada y manejo lenguajes como C++, Java, Python y Arduino.|
-| ![Integrante 3](foto3.jpg) | Sophie Mejia Cuitiva | Soy estudiante de Ingenieria de Sistemas en la Universidad Javeriana, he sido 3 veces monitora: introducción a la programación y programación avanzada. Enfocada en optimización de algoritmos y desarrollo de software. |
+| <img width="250" height="190" alt="Untitled-4 (1)" src="https://github.com/user-attachments/assets/125c960f-370b-4bc8-970d-cc3d1de73ca9" /> | David Santiago Calderón Idárraga | Soy estudiante de ingeneria de sistemas en la Universidad Javeriana. Me gusta el analisis y diseño de software. Estoy interesado en el diseño de bases de datos y estructuras de información. Soy monitor de redes y comunicaciones|
+| <img width="250" height="190" alt="Untitled-4 (1)" src="https://github.com/user-attachments/assets/1f488259-558d-4d50-b09c-3269254bacad" /> | Santiago Ibañez Niño | Soy estudiante de Ingeniería de Sistemas de 18 años, enfocado en el desarrollo de software con interés en inteligencia artificial, desarrollo web y analítica de datos. Cuento con experiencia en monitoría de programación avanzada y manejo lenguajes como C++, Java, Python y Arduino.|
+| <img width="250" height="190" alt="Untitled-4 (1)" src="https://github.com/user-attachments/assets/3316c7e5-f3b0-47d0-adc2-4e78a645f0c9" /> | Sophie Mejia Cuitiva | Soy estudiante de Ingenieria de Sistemas en la Universidad Javeriana, he sido 3 veces monitora: introducción a la programación y programación avanzada. Enfocada en optimización de algoritmos y desarrollo de software. |
 | ![Integrante 4](foto4.jpg) | Alejandro López Beltrán | Soy estudiante de Ingeniería de Sistemas en la Pontificia Universidad Javeriana. Estoy enfocado en la gerencia de proyectos, brindando soluciones a las empresas mediante herramientas de IA. Brindo tutorías personalizadas de C++ y Java. |
-| ![Integrante 5](foto5.jpg) | Esteban Blanco Madrid | Soy estudiante de Ingeniería de Sistemas en la Pontificia Universidad Javeriana y monitor de Estructuras de Datos. Me interesa el desarrollo web y aplicaciones de software, tanto a nivel frontend como backend.
+| <img width="250" height="190" alt="Untitled-4 (1)" src="https://github.com/user-attachments/assets/a59bac1f-929e-4f4d-b487-321bb8cd7cb5" /> | Esteban Blanco Madrid | Soy estudiante de Ingeniería de Sistemas en la Pontificia Universidad Javeriana y monitor de Estructuras de Datos. Me interesa el desarrollo web y aplicaciones de software, tanto a nivel frontend como backend.
 
 
 ## Historias de Usuario - ParkMe
@@ -36,6 +36,10 @@ ParkMe es una aplicación móvil que permite a los conductores encontrar parquea
 Historias: [Historias de usuarios - ParkMe.pdf](https://github.com/user-attachments/files/25329874/Historias.de.usuarios.-.ParkMe.pdf)
 
 ## Diagrama de Clases - ParkMe
+Diagrama de Clases:
+
+<img width="744" height="427" alt="Model Unico" src="https://github.com/user-attachments/assets/9f7e6718-6c61-436a-a674-3c3887d9211e" />
+
 
 ## MockUps Iniciales - ParkMe
 
