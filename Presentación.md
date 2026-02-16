@@ -4,7 +4,8 @@
 
 **Nombre del Proyecto:** ParkMe
 
-
+## ¿Qué es ParkMe?
+ParkMe es una aplicación móvil que permite a los conductores encontrar parqueaderos disponibles cerca de su ubicación y a los operadores publicar y gestionar sus espacios de parqueo. La plataforma muestra información como ubicación, precio, disponibilidad y fotos, facilitando la búsqueda y selección de un parqueadero de forma rápida, confiable y en tiempo real.
 
 ## Integrantes
 
