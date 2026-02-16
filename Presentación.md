@@ -1,7 +1,9 @@
 # ParkMe
 
 **Nombre del Grupo:** Axiom
-![69ba7d45-ed6c-41a3-825f-25dd648a1921 (1)](https://github.com/user-attachments/assets/32a5121f-6b94-449e-a431-0162a0a55db0)
+
+
+<img src="https://github.com/user-attachments/assets/3d4d0370-5058-44b0-83e5-d73c9227b597" width="400">
 **Nombre del Proyecto:** ParkMe
 
 
