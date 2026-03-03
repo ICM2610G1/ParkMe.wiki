@@ -44,5 +44,4 @@ Diagrama de Clases:
 
 Mockups Funcionalidades Principales: 
 
-[Mockups - ParkMe.pdf](https://github.com/user-attachments/files/25353372/Mockups.-.ParkMe.pdf)
-
+[Mockups - ParkMe.pdf](https://github.com/user-attachments/files/25699862/Mockups.-.ParkMe.pdf)
