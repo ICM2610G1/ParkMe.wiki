@@ -38,8 +38,8 @@ Historias: [Historias de usuarios - ParkMe.pdf](https://github.com/user-attachme
 ## Diagrama de Clases - ParkMe
 Diagrama de Clases:
 
-<img width="745" height="443" alt="Model Park ME" src="https://github.com/user-attachments/assets/fc93002f-d045-454a-9ba0-2a543bc24893" />
-<img width="2466" height="1962" alt="Model Unico" src="https://github.com/user-attachments/assets/cd4c2d73-bdd9-492a-b92a-e54a0eb4c9e1" />
+<img width="745" height="443" alt="Model Park ME" src="https://github.com/user-attachments/assets/9a85d7a1-2787-433b-803d-dcba6cb64351" />
+
 
 ## MockUps Iniciales - ParkMe
 
