@@ -33,7 +33,9 @@ ParkMe es una aplicación móvil que permite a los conductores encontrar parquea
 
 ## Historias de Usuario - ParkMe
 
-Historias: [Historias de usuarios - ParkMe.pdf](https://github.com/user-attachments/files/25329874/Historias.de.usuarios.-.ParkMe.pdf)
+Historias: 
+
+[Historias de usuarios - ParkMe.pdf](https://github.com/user-attachments/files/25705274/Historias.de.usuarios.-.ParkMe.pdf)
 
 ## Diagrama de Clases - ParkMe
 Diagrama de Clases:
