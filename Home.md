@@ -6,6 +6,7 @@
 - [Historias de Usuario - ParkMe](#historias-de-usuario---parkme)
 - [Historias de Usuario - ParkMe - Version 2](#historias-de-usuario---parkMe---version-2)
 - [Diagrama de Clases - ParkMe](#diagrama-de-clases---parkme)
+- [Diagrama de Clases - ParkMe - Version 2](#diagrama-de-clases---ParkMe---Version-2)
 - [MockUps Iniciales - ParkMe](#mockups-iniciales---parkme)
 
 **Nombre del Grupo:** Axiom
@@ -50,6 +51,13 @@ Historias:
 Diagrama de Clases:
 
 <img width="745" height="443" alt="Model Park ME" src="https://github.com/user-attachments/assets/9a85d7a1-2787-433b-803d-dcba6cb64351" />
+
+
+## Diagrama de Clases - ParkMe - Version 2
+Diagrama de Clases:
+
+<img width="745" height="443" alt="Model ParkeMe" src="https://github.com/user-attachments/assets/c8c1d980-b864-4741-89f9-e76e2207109f" />
+
 
 
 ## MockUps Iniciales - ParkMe
