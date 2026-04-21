@@ -4,6 +4,7 @@
 - [¿Qué es ParkMe?](#qué-es-parkme)
 - [Integrantes](#integrantes)
 - [Historias de Usuario - ParkMe](#historias-de-usuario---parkme)
+- [Historias de Usuario - ParkMe - Version 2](#historias-de-usuario---parkme-Version-2)
 - [Diagrama de Clases - ParkMe](#diagrama-de-clases---parkme)
 - [MockUps Iniciales - ParkMe](#mockups-iniciales---parkme)
 
@@ -37,6 +38,13 @@ Historias:
 
 [Historias de usuarios - ParkMe.pdf](https://github.com/user-attachments/files/25705274/Historias.de.usuarios.-.ParkMe.pdf)
 
+## Historias de Usuario - ParkMe - Version 2
+
+Historias: 
+
+[Historias de usuarios - ParkMe-Version 2.pdf](https://github.com/user-attachments/files/26932915/Historias.de.usuarios.-.ParkMe-Version.2.pdf)
+
+
 ## Diagrama de Clases - ParkMe
 Diagrama de Clases:
 
@@ -48,3 +56,4 @@ Diagrama de Clases:
 Mockups Funcionalidades Principales: 
 
 [Mockups - ParkMe.pdf](https://github.com/user-attachments/files/25699862/Mockups.-.ParkMe.pdf)
+
