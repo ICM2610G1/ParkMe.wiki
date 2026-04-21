@@ -4,7 +4,7 @@
 - [¿Qué es ParkMe?](#qué-es-parkme)
 - [Integrantes](#integrantes)
 - [Historias de Usuario - ParkMe](#historias-de-usuario---parkme)
-- [Historias de Usuario - ParkMe - Version 2](#historias-de-usuario---parkme-Version-2)
+- [Historias de Usuario - ParkMe - Version 2](#historias-de-usuario---parkMe---version-2)
 - [Diagrama de Clases - ParkMe](#diagrama-de-clases---parkme)
 - [MockUps Iniciales - ParkMe](#mockups-iniciales---parkme)
 
@@ -42,7 +42,8 @@ Historias:
 
 Historias: 
 
-[Historias de usuarios - ParkMe-Version 2.pdf](https://github.com/user-attachments/files/26932915/Historias.de.usuarios.-.ParkMe-Version.2.pdf)
+[Historias de usuarios - ParkMe-Version 2.pdf](https://github.com/user-attachments/files/26933391/Historias.de.usuarios.-.ParkMe-Version.2.pdf)
+
 
 
 ## Diagrama de Clases - ParkMe
