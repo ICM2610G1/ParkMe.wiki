@@ -1,12 +1,15 @@
 # ParkMe
-# Índice
+## Índice
 
 - [¿Qué es ParkMe?](#qué-es-parkme)
 - [Integrantes](#integrantes)
 - [Historias de Usuario - ParkMe](#historias-de-usuario---parkme)
 - [Historias de Usuario - ParkMe - Version 2](#historias-de-usuario---parkMe---version-2)
+- [Historias de Usuario - ParkMe - Version Final](#historias-de-usuario---parkMe---version-Final)
 - [Diagrama de Clases - ParkMe](#diagrama-de-clases---parkme)
 - [Diagrama de Clases - ParkMe - Version 2](#diagrama-de-clases---ParkMe---Version-2)
+- [Diagrama de Clases - ParkMe - Version Final](#diagrama-de-clases---ParkMe---Version-Final)
+- [Diagrama de Base de Datos - ParkMe - Version Final](#diagrama-de-bases-de-datos---ParkMe---Version-Final)
 - [MockUps Iniciales - ParkMe](#mockups-iniciales---parkme)
 
 **Nombre del Grupo:** Axiom
@@ -45,7 +48,12 @@ Historias:
 
 [Historias de usuarios - ParkMe-Version 2.pdf](https://github.com/user-attachments/files/26933391/Historias.de.usuarios.-.ParkMe-Version.2.pdf)
 
+## Historias de Usuario - ParkMe - Version Final
 
+[Historias de usuarios-ParkMe-Version FInal.pdf](https://github.com/user-attachments/files/28485646/Historias.de.usuarios-ParkMe-Version.FInal.pdf)
+
+
+Historias:
 
 ## Diagrama de Clases - ParkMe
 Diagrama de Clases:
@@ -58,6 +66,15 @@ Diagrama de Clases:
 
 <img width="745" height="443" alt="Model ParkeMe" src="https://github.com/user-attachments/assets/c8c1d980-b864-4741-89f9-e76e2207109f" />
 
+## Diagrama de Clases - ParkMe - Version Final
+Diagrama de Clases:
+
+<img width="745" height="443" alt="Diseño sin título (1)" src="https://github.com/user-attachments/assets/9cfa970e-9014-49a9-81c5-ad64c21169f8" />
+
+## Diagrama de Base de Datos - ParkMe - Version Final
+Diagrama de Bases de Datos:
+
+<img width="745" height="443" alt="DataBase (1)" src="https://github.com/user-attachments/assets/de7f0d5b-57b2-4afc-a000-0e3f5d0e2df9" />
 
 
 ## MockUps Iniciales - ParkMe
@@ -65,4 +82,3 @@ Diagrama de Clases:
 Mockups Funcionalidades Principales: 
 
 [Mockups - ParkMe.pdf](https://github.com/user-attachments/files/25699862/Mockups.-.ParkMe.pdf)
-
